@@ -1,5 +1,7 @@
 # SprocketVoice —— Sprocket 乘员语音模组
 
+> 仓库 `sproket-mod`：目前只有语音模组，之后会加更多模组。
+
 给 [Sprocket](https://store.steampowered.com/app/1671480/) 加的一套乘员语音：开火、命中、打偏、跳弹、击毁、装填、惨叫、准备就绪、着火、发现目标、被瞄准、被遮挡……
 
 素材取自 **GHPC（Gunner, HEAT, PC!）** 美系乘员语音，共 58 条，支持语音字幕。
